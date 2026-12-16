@@ -111,20 +111,20 @@ function App() {
         </h1>
 
         {/* Score Section */}
-        <div className="flex justify-between gap-2 mt-4">
+        <div className="flex justify-between gap-1 mt-4">
 
           <div className="bg-gray-200 p-3 rounded text-center flex-1">
-            <p className="text-red-600 font-bold">X:{scores.x}</p>
+            <p className="text-red-600 font-bold">X: {scores.x}</p>
            
           </div>
 
           <div className="bg-gray-200 p-3 rounded text-center flex-1">
-            <p className="font-bold">Draws:{scores.draws}</p>
+            <p className="font-bold">Draws: {scores.draws}</p>
            
           </div>
 
           <div className="bg-gray-200 p-3 rounded text-center flex-1">
-            <p className="text-blue-600 font-bold">O:{scores.o}</p>
+            <p className="text-blue-600 font-bold">O: {scores.o}</p>
             
           </div>
 
